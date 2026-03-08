@@ -475,3 +475,33 @@ body {
     font-size: 12px;
     white-space: nowrap;
 }
+/* Trạng thái mặc định: Ẩn (Gói hàng đang được gửi) */
+.product-card {
+    opacity: 0;
+    transform: translateY(40px); /* Đẩy xuống dưới 40px */
+    transition: all 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94); 
+}
+
+/* Trạng thái khi JS thêm class 'received': Hiện ra (Đã nhận) */
+.product-card.received {
+    opacity: 1 !important;
+    transform: translateY(0) !important;
+}
+
+/* CODEX FIX: Giu hover cho card sau khi da received */
+.product-card.received:hover {
+    transform: translateY(-2px) !important;
+    border-color: #ee4d2d;
+}
+
+/* CODEX THÊM: Trạng thái "đang gửi" trước khi chuyển sang "đã nhận" */
+.product-card.sending-up {
+    opacity: 0.45;
+    transform: translateY(18px);
+}
+
+/* CODEX FIX: Scroll up => card enters with a downward kick */
+.product-card.sending-down {
+    opacity: 0.45;
+    transform: translateY(-18px);
+}
