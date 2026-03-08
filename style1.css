@@ -4,7 +4,7 @@ body {
 }
 #all {
     width: 100%;
-    height: 8105px;
+    height: auto;
     background-color: #F5F5F5;
     margin-top: 0px;
 }
@@ -401,6 +401,7 @@ body {
     transition: 0.2s;
     cursor: pointer;
     min-width: 0;
+    border-radius: 10px;
 }
 
 .product-card:hover{
@@ -414,6 +415,7 @@ body {
     position: relative;
     overflow: hidden;
     background: #fafafa;
+    border-radius: 10px;
 }
 
 .product-image img{
@@ -488,6 +490,12 @@ body {
     transform: translateY(0) !important;
 }
 
+/* CODEX FIX: Giu hover cho card sau khi da received */
+.product-card.received:hover {
+    transform: translateY(-2px) !important;
+    border-color: #ee4d2d;
+}
+
 /* CODEX THÊM: Trạng thái "đang gửi" trước khi chuyển sang "đã nhận" */
 .product-card.sending-up {
     opacity: 0.45;
@@ -499,3 +507,62 @@ body {
     opacity: 0.45;
     transform: translateY(-18px);
 }
+
+.footer{
+    width:100%;
+    background:#2c2c2c;
+    color:white;
+    margin-top:40px;
+    margin-top: 2250px;
+}
+
+.footer-container{
+    width:70%;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    padding:40px 0;
+    gap:40px;
+}
+
+.footer-section{
+    flex:1;
+}
+
+.footer-section h3{
+    margin-bottom:15px;
+    font-size:18px;
+}
+
+.footer-section p{
+    font-size:14px;
+    line-height:1.6;
+    color:#ccc;
+}
+
+.footer-section ul{
+    list-style:none;
+    padding:0;
+}
+
+.footer-section ul li{
+    margin-bottom:8px;
+}
+
+.footer-section ul li a{
+    text-decoration:none;
+    color:#ccc;
+}
+
+.footer-section ul li a:hover{
+    color:white;
+}
+
+.footer-bottom{
+    text-align:center;
+    padding:15px;
+    border-top:1px solid #444;
+    font-size:13px;
+    color:#aaa;
+}
+
