@@ -72,7 +72,7 @@ body {
 .container-navbar-left ul li a {
     text-decoration: none;
     color: #fff;
-    font-size: 17px;
+    font-size: 15px;
 }
 
 .container-navbar-right {
@@ -87,13 +87,14 @@ body {
     padding: 0;
     list-style: none;
     padding-top: 8px;
-    margin-left: 170px;
+    margin-left: 50px;
 }
 
 .container-navbar-right ul li {
     display: inline-block;
-    margin-right: 20px;
+    margin-right: 15px;
     color: white;
+    font-size: 15px;
 }
 
 .nav-bottom{
@@ -169,7 +170,7 @@ body {
     flex-shrink: 0;
     color: #fff;
     float: left;
-    font-size: 12px;
+    font-size: 10px;
     margin-right: 10px;
     margin-top: 3px;
 }
@@ -177,7 +178,7 @@ body {
 .nav-bottom-center-bottom div a {
     text-decoration: none;
     color: #fff;
-    font-size: 12px;
+    font-size: 10px;
 }
 
 /*/////////////////////////// Main \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\*/
@@ -198,7 +199,7 @@ body {
 
 /* bạn đang thiếu dấu } ở đây nên tôi tách slider ra ngoài */
 .slider{
-    width: 797px;
+    width: 600px;
     height: 235px;
     float: left;
     position: relative;
@@ -267,7 +268,7 @@ body {
     height: 61px;
     line-height: 61px;
     padding-left: 20px;
-    font-size: 12px;
+    font-size: 10px;
     color: var(--text-gray);
     border-bottom: 1px solid var(--border);
     box-sizing: border-box;
@@ -306,7 +307,7 @@ body {
 
 .category-item p {
     margin: 0;
-    font-size: 14px;
+    font-size: 12px;
     line-height: 26px;
     color: var(--text-dark);
 }
@@ -337,7 +338,7 @@ body {
 .flash-text{
     color: var(--primary);
     font-weight: bold;
-    font-size: 20px;
+    font-size: 18px;
 }
 
 #countdown{
@@ -506,13 +507,13 @@ body {
 
 .product-price{
     color: var(--primary);
-    font-size: 16px;
+    font-size: 15px;
     font-weight: 500;
 }
 
 .product-sold{
     color: var(--text-gray);
-    font-size: 12px;
+    font-size: 10px;
     white-space: nowrap;
 }
 
